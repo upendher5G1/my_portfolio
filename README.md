@@ -1,54 +1,91 @@
-# Portfolio — Mora Upendhra Chary
+👨‍💻 Upendher Chary | Python Full Stack Developer
 
-A dependency-free personal portfolio built with plain HTML, CSS and
-JavaScript. No build tools, no frameworks — open `index.html` in a browser
-or deploy the folder as-is.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Django+%7C+React+%7C+PostgreSQL;Building+Practical+Web+Applications" alt="Typing SVG" />
+</p><p align="center">
+  <a href="https://upendher-portfolio.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Website-blue?style=for-the-badge&logo=netlify" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/upendher5G1">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/upendher">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>---
 
-## Folder structure
+🚀 About Me
 
-```
-Portfolio/
-├── index.html          Main page (all sections)
-├── css/
-│   └── style.css       Design tokens, layout, components, animations
-├── js/
-│   └── script.js        Nav, theme toggle, typing effect, scroll reveal, form
-├── images/              SVG placeholders (avatar + 6 project thumbnails)
-└── assets/
-    └── Upendhra_Chary_Mora_Resume.pdf   Downloadable resume
-```
+Hello! I'm Upendher Chary, an aspiring Python Full Stack Developer passionate about building useful, scalable, and user-friendly web applications.
 
-## Customize
+I enjoy working with backend development, frontend technologies, databases, REST APIs, and machine learning applications.
 
-- **Profile photo**: replace `images/avatar.svg` with a real photo
-  (`.jpg`/`.png`), then update the `src` in the hero's `.avatar-frame` in
-  `index.html`.
-- **Project thumbnails**: replace `images/project-1.svg` … `project-6.svg`
-  with real screenshots (same filenames, or update the `src` attributes).
-- **LinkedIn URL**: search `index.html` for `href="#"` next to the LinkedIn
-  icons and swap in your profile link.
-- **Resume file**: swap `assets/Upendhra_Chary_Mora_Resume.pdf` for an
-  updated export whenever your resume changes (keep the same filename, or
-  update the two `href` references in `index.html`).
-- **Contact form**: the form currently simulates a send in `js/script.js`
-  (`initContactForm`). Wire it to a real backend, or a service like
-  Formspree / EmailJS, by replacing the `setTimeout` block with a `fetch()`
-  call.
-- **Google Map**: the `.map-placeholder` block in the Contact section is a
-  visual placeholder — swap it for a real `<iframe>` embed from Google Maps.
-- **Colors / fonts**: everything is driven by CSS variables at the top of
-  `css/style.css` (`:root` and `[data-theme="dark"]`) — change the palette
-  or type scale in one place.
+- 💻 Interested in Python Full Stack Development.
+- 🐍 Working with Python and Django.
+- ⚛️ Building frontend applications with React.js.
+- 🗄️ Learning and working with SQL and PostgreSQL.
+- 🔧 Exploring REST APIs, Git, Docker, and deployment.
+- 🚀 Focused on building real-world projects and improving problem-solving skills.
 
-## Deploy
+🛠️ Technical Skills
 
-This is static, so it's ready to go on:
+Programming Languages
 
-- **GitHub Pages** — push the folder to a repo and enable Pages on the
-  `main` branch (`/` root).
-- **Netlify** — drag-and-drop the `Portfolio` folder onto Netlify's deploy
-  screen, or connect the repo.
-- **Vercel** — import the repo as a static project (no framework preset
-  needed).
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming languages"/>
+</p>Frameworks & Libraries
 
-No build step is required for any of the above.
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask,react,nodejs,express" alt="Frameworks and libraries"/>
+</p>Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite" alt="Databases"/>
+</p>Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel" alt="Development tools"/>
+</p>🌟 Featured Projects
+
+Project| Description| Technologies
+"InterviewPro AI" (https://ai-interview-practice-aljw.onrender.com)| Multi-round AI interview preparation platform| Python, Django, React, PostgreSQL
+"RoadGuard AI" (https://ai-based-road-safety-project.onrender.com)| Machine learning-based road safety application| Python, Flask, Machine Learning
+"JobConnect" (https://job-connect-upendher.vercel.app)| Full-stack job portal with multiple user roles| MongoDB, Express, React, Node.js
+"QR Xerox" (https://whatsapp-qr-seven.vercel.app)| QR-based Xerox shop and WhatsApp connection platform| Django, React, PostgreSQL
+"Fraud Detection" (https://fruad-transaction-detection-project.onrender.com)| Machine learning-based transaction fraud detection| Python, Flask, Scikit-learn
+"TaskFlow" (https://todo-list-3vbt.onrender.com)| Task management application| Python, Django
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=upendher5G1&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=upendher5G1&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages"/>
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=upendher5G1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>🎯 Current Focus
+
+- Strengthening Python and Django skills.
+- Building REST APIs with Django REST Framework.
+- Improving React.js development.
+- Practicing SQL and PostgreSQL.
+- Learning Docker and CI/CD.
+- Improving data structures and algorithms.
+- Preparing for Python Full Stack Developer opportunities.
+
+🤝 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/upendher">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/upendher5G1">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://upendher-portfolio.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=google-chrome" alt="Portfolio"/>
+  </a>
+</p>---
+
+<p align="center">
+  <b>Building. Learning. Improving. Every Day. 🚀</b>
+</p>
