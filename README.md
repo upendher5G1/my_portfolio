@@ -45,16 +45,55 @@ Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel" alt="Development tools"/>
-</p>🌟 Featured Projects
+🚀 Featured Projects
 
-Project| Description| Technologies
-"InterviewPro AI" (https://ai-interview-practice-aljw.onrender.com)| Multi-round AI interview preparation platform| Python, Django, React, PostgreSQL
-"RoadGuard AI" (https://ai-based-road-safety-project.onrender.com)| Machine learning-based road safety application| Python, Flask, Machine Learning
-"JobConnect" (https://job-connect-upendher.vercel.app)| Full-stack job portal with multiple user roles| MongoDB, Express, React, Node.js
-"QR Xerox" (https://whatsapp-qr-seven.vercel.app)| QR-based Xerox shop and WhatsApp connection platform| Django, React, PostgreSQL
-"Fraud Detection" (https://fruad-transaction-detection-project.onrender.com)| Machine learning-based transaction fraud detection| Python, Flask, Scikit-learn
-"TaskFlow" (https://todo-list-3vbt.onrender.com)| Task management application| Python, Django
+1. InterviewPro AI
 
+An AI-powered interview preparation platform featuring five structured interview rounds, from resume-based questions to managerial assessments.
+
+Tech Stack: Python · Django · React · PostgreSQL
+
+🔗 "Live Demo" (https://ai-interview-practice-aljw.onrender.com) | "GitHub Repository" (https://github.com/upendher5G1/AI-interview-practice)
+
+2. RoadGuard AI
+
+An AI-based road safety application that uses machine learning to analyze road-related data and generate safety predictions.
+
+Tech Stack: Python · Flask · Machine Learning
+
+🔗 "Live Demo" (https://ai-based-road-safety-project.onrender.com) | "GitHub Repository" (https://github.com/upendher5G1/AI_Based_Road_Safety_Project)
+
+3. JobConnect
+
+A full-stack job portal connecting job seekers and recruiters with job browsing, applications, recruitment and role-based dashboards.
+
+Tech Stack: MongoDB · Express.js · React · Node.js
+
+🔗 "Live Demo" (https://job-connect-upendher.vercel.app) | "GitHub Repository" (https://github.com/upendher5G1)
+
+4. QR Xerox
+
+A QR-based platform that connects customers with Xerox shops through WhatsApp, with shop management and QR code generation.
+
+Tech Stack: Python · Django REST Framework · React · PostgreSQL
+
+🔗 "Live Demo" (https://whatsapp-qr-seven.vercel.app)
+
+5. Fraud Transaction Detection
+
+A machine learning application that classifies financial transactions to identify potentially fraudulent activity.
+
+Tech Stack: Python · Flask · Scikit-learn · Pandas · SQLite
+
+🔗 "Live Demo" (https://fruad-transaction-detection-project.onrender.com) | "GitHub Repository" (https://github.com/upendher5G1/Fruad-Transaction-Detection-Project)
+
+6. TaskFlow
+
+A task management application that helps users organize daily activities, manage priorities and track task completion.
+
+Tech Stack: Python · Django · SQLite
+
+🔗 "Live Demo" (https://todo-list-3vbt.onrender.com) | "GitHub Repository" (https://github.com/upendher5G1/TODO_List)
 📊 GitHub Statistics
 
 <p align="center">
